@@ -12,8 +12,8 @@
 * [old page on previous ihart development](https://sites.google.com/a/mtholyoke.edu/the-care-and-keeping-of-ihart/)
 * [current ihart page](http://ihart-mhc.github.io/)
 * [jekyll, which is used on the above website](http://jekyllrb.com/docs/usage/)
-* [Fall 2014 software development logs](https://sites.google.com/a/mtholyoke.edu/the-ihart-team/the-team/sarah-robinson) (you may have to ask Pavlina for access)
-* all available iHart files on dropbox -- ask Pavlina for the link
+* [Fall 2014 software development logs](https://sites.google.com/a/mtholyoke.edu/the-ihart-team/the-team/sarah-robinson) (you may have to ask Professor St. John for access)
+* all available iHart files on Google Drive -- ask Professor St. John for access
 
 #### dev in general
 * not a link, but a note: don't use pyinstaller2.0, but 2.1 instead, because 2.0 doesn't work for our uses
