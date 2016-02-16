@@ -1,12 +1,16 @@
-## Do's and Don'ts
-1. Figure out a problem you want to fix or feature you want to add. There might be a list of goals and bugs, or you might have noticed something doesn't work, or a feature you want to add.
-1. Google it to see if anyone else has had a similar problem. Don't stop with one search; rephrase it and be general.
-1. If it's easy, great! Fix it, test it, move on. Make sure existing applications still work with the server correctly.
-1. If it's not easy, stop and think: is there a way to work around this problem and avoid doing a ton of work? If not, is the problem worth solving? 
-1. Test and debug along the way.
+## Development Requirements
+
+- Python 2.7
+- openCV (currently 2.x)
+    - [install with homebrew on OS X](https://jjyap.wordpress.com/2014/05/24/installing-opencv-2-4-9-on-mac-osx-with-python-support/)
+    - [install on Windows](http://docs.opencv.org/2.4/doc/tutorials/introduction/windows_install/windows_install.html) -- openCV requires the numpy library as well, which requires extra installation
+- PyInstaller (3.1)
+    - this can be installed with [pip](https://pip.pypa.io/en/stable/): `pip install pyinstaller`
+
+Make sure that changes are either backwards compatible or noted in multiple places, so that we don't break existing applications.
 
 ## Resources
-#### iHart dev
+#### iHart pages
 * [cs240, interactive media, and iHart](http://wiki.cs.mtholyoke.edu/mediawiki/cs240/index.php/Resources)
 * [old page on iHart](http://minerva.cs.mtholyoke.edu/ihart/links.html)
 * [old page on previous ihart development](https://sites.google.com/a/mtholyoke.edu/the-care-and-keeping-of-ihart/)
@@ -15,9 +19,7 @@
 * [Fall 2014 software development logs](https://sites.google.com/a/mtholyoke.edu/the-ihart-team/the-team/sarah-robinson) (you may have to ask Professor St. John for access)
 * all available iHart files on Google Drive -- ask Professor St. John for access
 
-#### dev in general
-* not a link, but a note: don't use pyinstaller2.0, but 2.1 instead, because 2.0 doesn't work for our uses
-* [pyinstaller and specifying documents for export](http://pythonhosted.org/PyInstaller/#hooks-in-detail)
+#### Development in general
 * GUIs and OpenCV together:
     * [python tkinter](https://wiki.python.org/moin/TkInter)
     * [opencv and qt4](http://www.iesensor.com/blog/2014/06/15/using-opencv-in-qt4-gui-using-python/)
