@@ -7,7 +7,12 @@
 - PyInstaller (3.1)
     - this can be installed with [pip](https://pip.pypa.io/en/stable/): `pip install pyinstaller`
 
-Make sure that changes are either backwards compatible or noted in multiple places, so that we don't break existing applications.
+## Development
+The server source files live in server --> src. It can be run simply with `python cvServer.py`. If you get import errors, refer to the above development requirements on what you might be missing.
+
+Exporting new versions of the server with PyInstaller uses the `cvServer.spec` file; if PyInstaller was installed via pip, you can use `pyinstaller cvServer.spec` to export a new version.
+
+Make sure that changes are either backwards compatible or noted in multiple places, so that we don't break existing applications. The server uses [semantic versioning](http://semver.org/).
 
 ## Resources
 #### iHart pages
@@ -16,8 +21,6 @@ Make sure that changes are either backwards compatible or noted in multiple plac
 * [old page on previous ihart development](https://sites.google.com/a/mtholyoke.edu/the-care-and-keeping-of-ihart/)
 * [current ihart page](http://ihart-mhc.github.io/)
 * [jekyll, which is used on the above website](http://jekyllrb.com/docs/usage/)
-* [Fall 2014 software development logs](https://sites.google.com/a/mtholyoke.edu/the-ihart-team/the-team/sarah-robinson) (you may have to ask Professor St. John for access)
-* all available iHart files on Google Drive -- ask Professor St. John for access
 
 #### Development in general
 * GUIs and OpenCV together:
