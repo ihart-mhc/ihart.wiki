@@ -12,6 +12,8 @@ The server source files live in server --> src. It can be run simply with `pytho
 
 Exporting new versions of the server with PyInstaller uses the `cvServer.spec` file; if PyInstaller was installed via pip, you can use `pyinstaller cvServer.spec` to export a new version.
 
+When new versions have been exported, come to GitHub and tag new releases so that they can be downloaded.
+
 Make sure that changes are either backwards compatible or noted in multiple places, so that we don't break existing applications. The server uses [semantic versioning](http://semver.org/).
 
 ## Resources
