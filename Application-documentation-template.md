@@ -22,6 +22,6 @@ This is an interactive scene created for iHart. This application DOES SOMETHING 
 If the APPLICATION.swf file is not working, you might need to re-export the application, or try with the .app or .exe versions (on OS X or Windows respectively).
 
 #### Versions  
-** APPLICATION v1.0.0**  
+**APPLICATION v1.0.0**  
 * author: YOUR NAME* 
 ```
