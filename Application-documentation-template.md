@@ -23,5 +23,5 @@ If the APPLICATION.swf file is not working, you might need to re-export the appl
 
 #### Versions  
 ** APPLICATION v1.0.0**  
-*author: YOUR NAME*  
+* author: YOUR NAME* 
 ```
