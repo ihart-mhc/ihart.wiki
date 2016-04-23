@@ -17,7 +17,7 @@ This is an interactive scene created for iHart. This application DOES SOMETHING 
 1. Make sure that the iHart program is running on your computer.
 2. Check that the camera is working and that you have specified an appropriate interest area.
 3. To run the application open the APPLICATION.swf file.
-4. As you move in front of the camera, you should see flowers appearing along the path of your movement.
+4. As you move in front of the camera, you should see WHATEVER THE APP DOES.
 
 If the APPLICATION.swf file is not working, you might need to re-export the application, or try with the .app or .exe versions (on OS X or Windows respectively).
 
