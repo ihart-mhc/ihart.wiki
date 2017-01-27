@@ -1,10 +1,10 @@
 ## Development Requirements
 
 - Python 2.7
-- openCV (currently 2.x)
+- openCV (library required for running the server source code, currently 2.4.x)
     - [install with homebrew on OS X](https://jjyap.wordpress.com/2014/05/24/installing-opencv-2-4-9-on-mac-osx-with-python-support/)
     - [install on Windows](http://docs.opencv.org/2.4/doc/tutorials/introduction/windows_install/windows_install.html) -- openCV requires the numpy library as well, which requires extra installation
-- PyInstaller (3.1)
+- PyInstaller (module required for exporting the server to an executable app, currently 3.1)
     - this can be installed with [pip](https://pip.pypa.io/en/stable/): `pip install pyinstaller`
 
 ## Development
