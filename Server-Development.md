@@ -2,7 +2,7 @@
 
 - Python 2.7
 - openCV (library required for running the server source code, currently 2.4.x)
-    - [install with homebrew on OS X](https://jjyap.wordpress.com/2014/05/24/installing-opencv-2-4-9-on-mac-osx-with-python-support/)
+    - [install with homebrew on OS X](https://jjyap.wordpress.com/2014/05/24/installing-opencv-2-4-9-on-mac-osx-with-python-support/). OS X/MacOS now require the extra step of editing your .bash_profile to include the line `export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python2.7/site-packages`. You may have to `touch ~/.bash_profile` before editing it.
     - [install on Windows](http://docs.opencv.org/2.4/doc/tutorials/introduction/windows_install/windows_install.html) -- openCV requires the numpy library as well, which requires extra installation
 - PyInstaller (module required for exporting the server to an executable app, currently 3.1)
     - this can be installed with [pip](https://pip.pypa.io/en/stable/): `pip install pyinstaller`
