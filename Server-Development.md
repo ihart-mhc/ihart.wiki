@@ -16,7 +16,7 @@ Exporting new versions of the server with PyInstaller uses the `cvServer.spec` f
 
 When new versions have been exported, come to GitHub and tag new releases so that they can be downloaded.
 
-Make sure that changes are listed in [CHANGELOG.md](/CHANGELOG.md). The server uses [semantic versioning](http://semver.org/).
+Make sure that changes are listed in [CHANGELOG.md](https://github.com/ihart-mhc/ihart/blob/master/CHANGELOG.md). The server uses [semantic versioning](http://semver.org/).
 
 ## Resources
 #### iHart pages
