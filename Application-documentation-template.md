@@ -14,8 +14,8 @@ This is an interactive scene created for iHart. This application DOES SOMETHING 
 * __README.md__
 
 #### How to run the application  
-1. Make sure that the iHart program is running on your computer.
-2. Check that the camera is working and that you have specified an appropriate interest area.
+1. Make sure that the iHart software is running on your computer (see the `server/dist` folder).
+2. Check that the camera is working. You can optionally change the area of interest (right click to remove, click and drag to add).
 3. To run the application open the APPLICATION.swf file.
 4. As you move in front of the camera, you should see WHATEVER THE APP DOES.
 
