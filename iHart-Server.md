@@ -47,3 +47,6 @@ The server is structured in the following way:
 - Method `startMainServer` creates the Data and SocketHandler instances, and creates the GUI (which currently just calls `Data.createGUI()`). It then calls `run()`.
 - Method `decideCameraTrackbars` is the callback for when the trackbars in the startup window change.
 - Method `run` is the main loop for the program.
+
+## Utility Methods -- [utility.py](https://github.com/ihart-mhc/ihart/blob/master/server/src/utility.py)
+- `resource_path` gets the absolute path to a resource and should be used when referencing any external files (such as the help images and the face detection XML file).
