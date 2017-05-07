@@ -8,18 +8,18 @@ The below is a template for application documentation. When a new application is
 This is an interactive scene created for iHart. This application DOES SOMETHING COOL.
 
 #### Files included
-* __APPLICATION.as__ - the application source code
-* __APPLICATION.fla__ - the application gui
-* __APPLICATION.swf__, __APPLICATION.app__, __APPLICATION.exe__ - the exported application
+* __APPLICATION.??__ - source code
+* __APPLICATION.app__, __APPLICATION.exe__ - the exported application
 * __README.md__
 
 #### How to run the application  
 1. Make sure that the iHart software is running on your computer (see the `server/dist` folder).
 2. Check that the camera is working. You can optionally change the area of interest (right click to remove, click and drag to add).
-3. To run the application open the APPLICATION.swf file.
+3. To run the application open the appropriate exported file (`.app` or `.exe`). If one of those does not exist, see the website for how to run an application.
 4. As you move in front of the camera, you should see WHATEVER THE APP DOES.
 
-If the APPLICATION.swf file is not working, you might need to re-export the application, or try with the .app or .exe versions (on OS X or Windows respectively).
+#### Libraries used
+List the libraries you've used here (for example, if you use an external Python library for GUI development that needs to be installed).
 
 #### Versions  
 **APPLICATION v1.0.0**  
